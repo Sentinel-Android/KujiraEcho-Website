@@ -1,0 +1,25 @@
+{
+  "repositoryUrl": "https://github.com/Sentinel-Android/KujiraEcho",
+  "releasesUrl": "",
+  "releaseTag": "",
+  "androidDownloadUrl": "",
+  "windowsDownloadUrl": "",
+  "siteUrl": "https://kujiraecho.aditusan.dev",
+  "releaseLabel": "Preview",
+  "description": "Play audio through a Windows Bluetooth speaker or send and receive audio in an Android and Windows group with KujiraEcho.",
+  "appName": "KujiraEcho",
+  "repositoryPublic": false,
+  "studioGitHub": "https://github.com/Sentinel-Android",
+  "androidPackage": "dev.aditusan.speakersharing",
+  "playPublished": false,
+  "microsoftProductId": "",
+  "publisherId": "ca-pub-6483738937839008",
+  "availability": "Store listings are planned. These links search the stores for KujiraEcho.",
+  "shareImage": "logo-512.png",
+  "imageDescription": "KujiraEcho app icon",
+  "descriptions": {
+    "privacy.html": "How the KujiraEcho website handles preferences, advertising and links to other sites.",
+    "downloads.html": "Check KujiraEcho availability and device requirements for Android and Windows.",
+    "get-started.html": "How to set up KujiraEcho on Android and Windows."
+  }
+}

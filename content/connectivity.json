@@ -1,0 +1,47 @@
+[
+  {
+    "id": "speaker",
+    "title": "PC speaker",
+    "eyebrow": "PC SPEAKER",
+    "headline": "Listen on a PC",
+    "description": "Make the PC a Bluetooth audio receiver. The phone pairs in its normal Bluetooth settings and stays in charge of playback.",
+    "status": "implemented",
+    "visual": "network",
+    "steps": [
+      "Enable speaker on Windows",
+      "Make the PC discoverable",
+      "Select it as the audio output"
+    ],
+    "note": "Media buttons in this mode depend on support from the sending device."
+  },
+  {
+    "id": "host",
+    "title": "Host a group",
+    "eyebrow": "HOST A GROUP",
+    "headline": "Choose who listens",
+    "description": "A Windows PC or an Android phone can host the group. The host can send or receive audio and can keep the room open when someone leaves.",
+    "status": "implemented",
+    "visual": "network",
+    "steps": [
+      "Choose Send audio or Receive audio",
+      "Start hosting",
+      "Make the host discoverable"
+    ],
+    "note": "The group allows up to 16 members including the host. Hardware and bandwidth can reduce that number."
+  },
+  {
+    "id": "join",
+    "title": "Join a group",
+    "eyebrow": "JOIN A GROUP",
+    "headline": "Send or receive",
+    "description": "Join from the app, then choose which receivers should play the audio. To switch roles, leave and rejoin.",
+    "status": "implemented",
+    "visual": "network",
+    "steps": [
+      "Choose a role",
+      "Use Find host and connect",
+      "Choose receivers and start sharing"
+    ],
+    "note": "Each receiver plays independently. Playback across devices is not synchronised."
+  }
+]
